@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-image: url("event.jpg/walpapper\ .jpg");
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+nav {
+  background-color: #0a3d62;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+header {
+  text-align: center;
+  padding: 40px 0;
+  background-color: #f8c291;
+}
+
+header h1 {
+  font-size: 2em;
+  color: #2d3436;
+}
+
+#tentang {
+  background-color: #f5eeee;
+  padding: 30px;
+  margin-top: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+#tentang img {
+  max-width: 250px;
+  border-radius: 11px;
+  margin: 20px 0;
+}
+
+#tentang button {
+  background-color: #1f23fd;
+  border: none;
+  color: white;
+  padding: 12px 20px;
+  margin-top: 15px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#tentang button:hover {
+  background-color: #2f68e2;
+}
+
+.container {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background-color: #dfe6e9;
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  max-width: 600px;
+}
+
+.card button {
+  background-color: #0984e3;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+}
+
+.card button:hover {
+  background-color: #2464a3;
+}
+#content {
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  text-align: center;
+}
+
+#content div {
+  font-family: Arial, sans-serif;
+  color: #333;
+  font-size: 1.2em;
+  line-height: 1.6;
+}
+.tables-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+.table {
+  flex: 1;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th {
+  background-color: #f2f2f2;
+}
+.container {
+  background-color: rgb(235, 221, 221);
+  justify-content: center;
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.content {
+  width: 200px;
+  height: 100px;
+  background-color: rgb(172, 172, 135);
+}
